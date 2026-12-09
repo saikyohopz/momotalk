@@ -35,6 +35,10 @@ public static class JsonExtensions {
     extension(JsonElement e) {
         public JsonElement? GetPropertyOrNull(string name) {
             if (e.TryGetProperty(name, out JsonElement element)) {
+                if (element.ValueKind == JsonValueKind.Null) {
+                    return null;
+                }
+
                 return element;
             }
 
