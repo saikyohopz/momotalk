@@ -14,7 +14,7 @@ public class ObMessageSender {
     /// <summary>
     /// 群名片（群聊）或备注（私聊）
     /// </summary>
-    public required string Card { get; set; }
+    public string? Card { get; set; }
     
     /// <summary>
     /// 性别，若对方未公开性别则返回null
