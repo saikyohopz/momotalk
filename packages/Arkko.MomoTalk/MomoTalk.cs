@@ -60,12 +60,23 @@ public class MomoTalk {
     }
 
     /// <summary>
-    /// 戳一戳（NapCat）
+    /// 戳一戳
     /// </summary>
     /// <param name="userId">用户ID</param>
     /// <param name="groupId">群ID，不传则通过私聊发送</param>
     public async Task SendPoke(long userId, long? groupId) {
         await OneBot.Apis.SendPoke(userId, groupId);
+    }
+
+    /// <summary>
+    /// 获取用户头像链接
+    /// </summary>
+    /// <param name="userId">用户ID</param>
+    /// <returns>头像链接</returns>
+    public async Task<string> GetFriendAvatar(long userId) {
+        ObUrl url = await OneBot.Apis.GetQqAvatar(userId, null);
+
+        return url.Url;
     }
 
     public async Task ConnectAsync() {

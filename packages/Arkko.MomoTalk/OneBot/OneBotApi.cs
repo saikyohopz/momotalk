@@ -139,4 +139,31 @@ public class OneBotApi(IOneBotClient client) {
             }), true
         );
     }
+
+    public async Task FriendPoke(long userId) {
+        await Client.SendApiRequestAsync<object>(new ApiRequest("friend_poke", new {
+            UserId = userId,
+        }), true);
+    }
+
+    public async Task GroupPoke(long groupId, long userId) {
+        await Client.SendApiRequestAsync<object>(new ApiRequest("friend_poke", new {
+            GroupId = groupId,
+            UserId = userId,
+        }), true);
+    }
+
+    public async Task SendPoke(long userId, long? groupId) {
+        await Client.SendApiRequestAsync<object>(new ApiRequest("send_poke", new {
+            UserId = userId,
+            GroupId = groupId,
+        }), true);
+    }
+
+    public async Task<ObUrl> GetQqAvatar(long userId, long? groupId) {
+        return await Client.SendApiRequestAsync<ObUrl>(new ApiRequest("get_qq_avatar", new {
+            UserId = userId,
+            GroupId = groupId,
+        }));
+    }
 }
