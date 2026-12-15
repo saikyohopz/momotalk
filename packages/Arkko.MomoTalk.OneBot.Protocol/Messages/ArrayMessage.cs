@@ -1,4 +1,4 @@
-﻿namespace Arkko.MomoTalk.OneBot.Protocol.Messages;
+namespace Arkko.MomoTalk.OneBot.Protocol.Messages;
 
 public class ArrayMessage {
     public string Type { get; set; }

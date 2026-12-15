@@ -1,4 +1,4 @@
-﻿using Arkko.MomoTalk.Foundation.Utils;
+using Arkko.MomoTalk.Foundation.Utils;
 using Arkko.MomoTalk.OneBot.Protocol.Events;
 using System.Text.Json;
 

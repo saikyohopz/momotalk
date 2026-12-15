@@ -1,4 +1,4 @@
-﻿using Arkko.MomoTalk.OneBot.Protocol.Messages;
+using Arkko.MomoTalk.OneBot.Protocol.Messages;
 using Arkko.MomoTalk.OneBot.Protocol.Models;
 using System.Text.Json.Serialization;
 

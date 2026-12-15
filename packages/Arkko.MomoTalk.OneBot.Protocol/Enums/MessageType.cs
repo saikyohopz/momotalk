@@ -1,4 +1,4 @@
-﻿namespace Arkko.MomoTalk.OneBot.Protocol.Enums;
+namespace Arkko.MomoTalk.OneBot.Protocol.Enums;
 
 public enum MessageType {
     Private,

@@ -1,4 +1,4 @@
-﻿using Arkko.MomoTalk.Hosting.Attributes;
+using Arkko.MomoTalk.Hosting.Attributes;
 using Microsoft.Extensions.DependencyInjection;
 
 namespace Arkko.MomoTalk.Hosting.Services;

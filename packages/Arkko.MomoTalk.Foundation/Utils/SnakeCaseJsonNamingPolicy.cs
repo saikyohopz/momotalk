@@ -1,4 +1,4 @@
-﻿using System.Text;
+using System.Text;
 using System.Text.Json;
 
 namespace Arkko.MomoTalk.Foundation.Utils;
@@ -9,7 +9,7 @@ public class SnakeCaseJsonNamingPolicy : JsonNamingPolicy {
             return name;
 
         StringBuilder result = new();
-        
+
         result.Append(char.ToLowerInvariant(name[0]));
 
         for (int i = 1; i < name.Length; i++) {

@@ -1,4 +1,4 @@
-﻿using Arkko.MomoTalk.OneBot.Protocol.Events;
+using Arkko.MomoTalk.OneBot.Protocol.Events;
 using JetBrains.Annotations;
 using Microsoft.Extensions.Logging;
 

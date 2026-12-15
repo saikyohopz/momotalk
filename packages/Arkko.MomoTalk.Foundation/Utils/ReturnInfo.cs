@@ -1,4 +1,4 @@
-﻿namespace Arkko.MomoTalk.Foundation.Utils;
+namespace Arkko.MomoTalk.Foundation.Utils;
 
 /// <summary>
 /// 方法返回值信息

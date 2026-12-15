@@ -1,4 +1,4 @@
-﻿using System.Reflection;
+using System.Reflection;
 using System.Runtime.CompilerServices;
 
 namespace Arkko.MomoTalk.Foundation.Utils;
@@ -6,24 +6,24 @@ namespace Arkko.MomoTalk.Foundation.Utils;
 public static class ReflectionUtils {
     public static IEnumerable<Type> FindTypesWithAttribute<TAttribute>() where TAttribute : Attribute {
         return from assembly in AppDomain.CurrentDomain.GetAssemblies()
-            from type in assembly.GetTypes()
-            where type.GetCustomAttribute<TAttribute>(true) != null
-            select type;
+               from type in assembly.GetTypes()
+               where type.GetCustomAttribute<TAttribute>(true) != null
+               select type;
     }
 
     public static List<MethodInfo> FindMethodsWithAttribute<TAttribute>()
     where TAttribute : Attribute {
         return (from assembly in AppDomain.CurrentDomain.GetAssemblies()
-            from type in assembly.GetTypes()
-            from method in type.GetMethods(
-                BindingFlags.Instance
-                | BindingFlags.Static
-                | BindingFlags.Public
-                | BindingFlags.NonPublic
-                | BindingFlags.DeclaredOnly
-            )
-            where method.IsDefined(typeof(TAttribute), false)
-            select method).ToList();
+                from type in assembly.GetTypes()
+                from method in type.GetMethods(
+                    BindingFlags.Instance
+                    | BindingFlags.Static
+                    | BindingFlags.Public
+                    | BindingFlags.NonPublic
+                    | BindingFlags.DeclaredOnly
+                )
+                where method.IsDefined(typeof(TAttribute), false)
+                select method).ToList();
     }
 
     public static ReturnInfo AnalyzeReturn(MethodInfo method) {

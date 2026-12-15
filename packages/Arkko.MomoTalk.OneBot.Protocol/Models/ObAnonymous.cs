@@ -1,4 +1,4 @@
-﻿namespace Arkko.MomoTalk.OneBot.Protocol.Models;
+namespace Arkko.MomoTalk.OneBot.Protocol.Models;
 
 public class ObAnonymous {
     public long Id { get; set; }

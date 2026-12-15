@@ -1,4 +1,4 @@
-﻿namespace Arkko.MomoTalk.OneBot.Protocol.Events;
+namespace Arkko.MomoTalk.OneBot.Protocol.Events;
 
 public class EventRequestFriend : EventRequest {
     public long UserId { get; set; }

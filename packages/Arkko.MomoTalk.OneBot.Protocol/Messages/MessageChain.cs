@@ -1,4 +1,4 @@
-﻿namespace Arkko.MomoTalk.OneBot.Protocol.Messages;
+namespace Arkko.MomoTalk.OneBot.Protocol.Messages;
 
 public class MessageChain : List<MessageBase> {
     public MessageChain() { }

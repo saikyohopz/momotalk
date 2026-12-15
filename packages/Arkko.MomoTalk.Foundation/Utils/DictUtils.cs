@@ -1,4 +1,4 @@
-﻿using System.Collections.Immutable;
+using System.Collections.Immutable;
 
 namespace Arkko.MomoTalk.Foundation.Utils;
 
@@ -16,10 +16,10 @@ public static class DictUtils {
     public static TV ComputeIfAbsent<TK, TV>(this IDictionary<TK, TV> dict, TK key, Func<TK, TV> provider) {
         if (!dict.TryGetValue(key, out TV? value)) {
             value = provider.Invoke(key);
-            
+
             dict.Add(key, value);
         }
-        
+
         return value;
     }
 }

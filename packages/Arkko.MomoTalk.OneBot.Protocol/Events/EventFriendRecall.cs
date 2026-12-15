@@ -1,4 +1,4 @@
-﻿namespace Arkko.MomoTalk.OneBot.Protocol.Events;
+namespace Arkko.MomoTalk.OneBot.Protocol.Events;
 
 public class EventFriendRecall : EventNotice {
     public long UserId { get; set; }

@@ -1,4 +1,4 @@
-﻿namespace Arkko.MomoTalk.Hosting.Attributes;
+namespace Arkko.MomoTalk.Hosting.Attributes;
 
 [AttributeUsage(AttributeTargets.Method | AttributeTargets.Class)]
 public class MessageCommandCategoryAttribute : Attribute {

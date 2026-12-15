@@ -1,4 +1,4 @@
-﻿using Arkko.MomoTalk.Foundation.Utils;
+using Arkko.MomoTalk.Foundation.Utils;
 using Arkko.MomoTalk.OneBot.Protocol.Events;
 using Arkko.MomoTalk.OneBot.Protocol.Messages;
 using Arkko.MomoTalk.OneBot.Protocol.Models;
@@ -175,7 +175,7 @@ public class OneBotClient : IOneBotClient, IDisposable, IAsyncDisposable {
     }
 
     private async Task LoopHandleMessageEventAsync() {
-        for (;;) {
+        for (; ; ) {
             try {
                 await HandleMessageEventAsync();
             } catch (Exception ex) when (ex is OperationCanceledException or WebSocketException) {

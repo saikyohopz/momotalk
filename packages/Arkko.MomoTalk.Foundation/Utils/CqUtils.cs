@@ -1,4 +1,4 @@
-﻿using System.Text;
+using System.Text;
 
 namespace Arkko.MomoTalk.Foundation.Utils;
 
@@ -8,11 +8,11 @@ internal static class CqUtils {
 
         foreach ((string k, object v) in data) {
             object value = v;
-            
+
             if (v is bool) {
                 value = Convert.ToInt32(v);
             }
-            
+
             string stringified = EscapeSpecialChars(value.ToString() ?? string.Empty);
 
             sb.Append(k).Append('=').Append(stringified);

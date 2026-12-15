@@ -1,4 +1,4 @@
-﻿namespace Arkko.MomoTalk.OneBot.Protocol.Events;
+namespace Arkko.MomoTalk.OneBot.Protocol.Events;
 
 public class EventGroupLuckyKing : EventNoticeNotify {
     public long GroupId { get; set; }

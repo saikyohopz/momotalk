@@ -1,4 +1,4 @@
-﻿using Arkko.MomoTalk.OneBot.Protocol.Messages;
+using Arkko.MomoTalk.OneBot.Protocol.Messages;
 
 namespace Arkko.MomoTalk.OneBot.Protocol.Events;
 

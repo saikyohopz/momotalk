@@ -1,10 +1,10 @@
-﻿namespace Arkko.MomoTalk.Foundation.Utils;
+namespace Arkko.MomoTalk.Foundation.Utils;
 
 public class IdWorker {
     private const long StartTimestamp = 1480166465631L;
 
     private const int SequenceBit = 12;
-    
+
     private const int MachineBit = 5;
 
     private const int DatacenterBit = 5;
@@ -43,7 +43,7 @@ public class IdWorker {
         if (mid is > MaxMachineNum or < 0) {
             throw new Exception($"机器Id应在(0,{MaxMachineNum})之间");
         }
-        
+
         _datacenterId = cid;
         _machineId = mid;
     }

@@ -1,4 +1,4 @@
-﻿namespace Arkko.MomoTalk.Hosting.Common;
+namespace Arkko.MomoTalk.Hosting.Common;
 
 public struct MessageCommandInfo {
     public string Category { get; set; } = "default";

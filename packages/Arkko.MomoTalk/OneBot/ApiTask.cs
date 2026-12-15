@@ -1,4 +1,4 @@
-﻿using Arkko.MomoTalk.Foundation.Utils;
+using Arkko.MomoTalk.Foundation.Utils;
 using System.Text.Json;
 
 namespace Arkko.MomoTalk.OneBot;
@@ -27,7 +27,7 @@ public class ApiTask : TaskCompletionSource<JsonElement> {
         if (!_nullable && o.ValueKind == JsonValueKind.Null) {
             throw new NullReferenceException("not nullable value is null");
         }
-        
+
         return o.Deserialize<T>(JsonOptions.SnakeCaseInstance)!;
     }
 }

@@ -1,4 +1,4 @@
-﻿using Arkko.MomoTalk.OneBot.Protocol.Events;
+using Arkko.MomoTalk.OneBot.Protocol.Events;
 using System.Text.Json;
 
 namespace Arkko.MomoTalk.OneBot.Protocol.Messages;
@@ -7,7 +7,7 @@ public class ObReply : MessageBase {
     internal override string TypeId => "reply";
 
     public string Id { get; set; }
-    
+
     internal ObReply() { }
 
     public ObReply(string id) {

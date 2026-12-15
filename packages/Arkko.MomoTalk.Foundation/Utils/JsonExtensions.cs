@@ -1,4 +1,4 @@
-﻿using System.Text.Json;
+using System.Text.Json;
 
 namespace Arkko.MomoTalk.Foundation.Utils;
 
@@ -16,17 +16,17 @@ public static class JsonExtensions {
             return s.DeserializeFromJsonNullable<T>(options)
                 ?? throw new NullReferenceException("not nullable value is null");
         }
-        
+
         public T? DeserializeFromJsonNullable<T>(JsonSerializerOptions? options = null) {
             options ??= JsonOptions.DefaultInstance;
-            
+
             return JsonSerializer.Deserialize<T>(s, JsonOptions.DefaultInstance);
         }
-        
+
         public Dictionary<string, object?> DeserializeFromJson(JsonSerializerOptions? options = null) {
             return s.DeserializeFromJson<Dictionary<string, object?>>(options);
         }
-        
+
         public Dictionary<string, object?>? DeserializeFromJsonNullable(JsonSerializerOptions? options = null) {
             return s.DeserializeFromJsonNullable<Dictionary<string, object?>>(options);
         }

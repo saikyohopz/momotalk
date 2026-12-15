@@ -1,4 +1,4 @@
-﻿using Microsoft.Extensions.Logging;
+using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Logging.Abstractions;
 
 namespace Arkko.MomoTalk;
@@ -13,7 +13,7 @@ public class MomoTalkConfig {
     public TimeSpan RetryRest = TimeSpan.FromSeconds(30);
 
     public TimeSpan WebSocketHeartbeat = TimeSpan.FromSeconds(60);
-    
+
     public string WebSocketUrl { get; set; }
 
     public MomoTalkConfig(string webSocketUrl) {

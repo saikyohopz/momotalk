@@ -1,4 +1,4 @@
-﻿using Arkko.MomoTalk.OneBot.Protocol.Events;
+using Arkko.MomoTalk.OneBot.Protocol.Events;
 using Microsoft.Extensions.Logging;
 using System.Reflection;
 using System.Text.Json;
@@ -14,8 +14,8 @@ public class MessagePacker {
         _logger = loggerFactory.CreateLogger<MessagePacker>();
 
         IEnumerable<Type> types = from type in Assembly.GetAssembly(typeof(MessageBase))!.GetTypes()
-            where typeof(MessageBase).IsAssignableFrom(type) && type != typeof(MessageBase)
-            select type;
+                                  where typeof(MessageBase).IsAssignableFrom(type) && type != typeof(MessageBase)
+                                  select type;
 
         foreach (Type type in types) {
             ConstructorInfo? ctor = type.GetConstructor(BindingFlags.NonPublic | BindingFlags.Instance, []);
