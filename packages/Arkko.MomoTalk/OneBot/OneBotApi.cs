@@ -132,7 +132,7 @@ public class OneBotApi(IOneBotClient client) {
 
     public async Task HandleQuickOperation<TEvent>(TEvent context, object operation)
     where TEvent : EventBase {
-        await client.SendApiRequestAsync<object>(
+        await client.SendApiRequestAsync(
             new ApiRequest(".handle_quick_operation", new {
                 Context = context,
                 Operation = operation,
@@ -141,20 +141,20 @@ public class OneBotApi(IOneBotClient client) {
     }
 
     public async Task FriendPoke(long userId) {
-        await Client.SendApiRequestAsync<object>(new ApiRequest("friend_poke", new {
+        await Client.SendApiRequestAsync(new ApiRequest("friend_poke", new {
             UserId = userId,
         }), true);
     }
 
     public async Task GroupPoke(long groupId, long userId) {
-        await Client.SendApiRequestAsync<object>(new ApiRequest("friend_poke", new {
+        await Client.SendApiRequestAsync(new ApiRequest("friend_poke", new {
             GroupId = groupId,
             UserId = userId,
         }), true);
     }
 
     public async Task SendPoke(long userId, long? groupId) {
-        await Client.SendApiRequestAsync<object>(new ApiRequest("send_poke", new {
+        await Client.SendApiRequestAsync(new ApiRequest("send_poke", new {
             UserId = userId,
             GroupId = groupId,
         }), true);
@@ -165,5 +165,13 @@ public class OneBotApi(IOneBotClient client) {
             UserId = userId,
             GroupId = groupId,
         }));
+    }
+
+    public async Task SetMessageEmojiLike(int messageId, int emojiId, bool set) {
+        await Client.SendApiRequestAsync(new ApiRequest("set_msg_emoji_like", new {
+            MessageId = messageId,
+            EmojiId = emojiId,
+            Set = set,
+        }), true);
     }
 }

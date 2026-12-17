@@ -79,6 +79,16 @@ public class MomoTalk {
         return url.Url;
     }
 
+    /// <summary>
+    /// 表情回应消息
+    /// </summary>
+    /// <param name="messageId">消息ID</param>
+    /// <param name="emojiId">表情ID</param>
+    /// <param name="set">是否回应</param>
+    public async Task SetMessageEmojiLike(int messageId, int emojiId, bool set) {
+        await OneBot.Apis.SetMessageEmojiLike(messageId, emojiId, set);
+    }
+
     public async Task ConnectAsync() {
         await OneBot.ConnectAsync();
 
